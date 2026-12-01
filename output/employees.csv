@@ -1,0 +1,9 @@
+employee_id,name,age,gender,department,designation,salary,email,joining_date
+EMP001,Arjun Reddy,28,Male,Engineering,Python Developer,65000,arjun.reddy@example.com,2023-04-15
+EMP002,Priya Sharma,26,Female,Human Resources,HR Executive,45000,priya.sharma@example.com,2022-08-10
+EMP003,Rahul Verma,31,Male,Finance,Financial Analyst,72000,rahul.verma@example.com,2021-06-21
+EMP004,Sneha Reddy,27,Female,Engineering,Software Engineer,60000,sneha.reddy@example.com,2023-01-09
+EMP005,Karthik Kumar,30,Male,IT Operations,DevOps Engineer,80000,karthik.kumar@example.com,2020-11-16
+EMP006,Ananya Rao,25,Female,Marketing,Marketing Executive,42000,ananya.rao@example.com,2024-02-05
+EMP007,Vikram Singh,32,Male,Engineering,Senior Backend Developer,95000,vikram.singh@example.com,2019-07-22
+EMP008,Meera Nair,29,Female,Finance,Accountant,55000,meera.nair@example.com,2022-03-14
